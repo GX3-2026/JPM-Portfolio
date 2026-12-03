@@ -47,10 +47,10 @@ nav a:hover{color:var(--ink)}nav a.on{background:var(--ink);color:var(--bg)}
 .chip{display:flex;align-items:baseline;gap:10px;margin-top:14px;font-size:13px;color:var(--mut)}
 .chip b{font-size:20px;color:var(--ink)}
 @keyframes flt{50%{transform:translateY(-12px)}}
-.mq::before,
-.mq::after{
-    display:none;
-}
+.mq{margin-top:70px;background:var(--a);color:#0a0a0a;overflow:hidden;white-space:nowrap;padding:16px 0}
+.mq div{display:inline-block;animation:mq 30s linear infinite;font:800 22px/1 "Bricolage Grotesque";letter-spacing:-.02em}
+.mq span{margin:0 26px}.mq i{font-style:normal}
+@keyframes mq{to{transform:translateX(-50%)}}
 @keyframes mq{to{transform:translateX(-50%)}}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:70px 0 0}
 .stats div{border-top:2px solid var(--ink);padding-top:14px}.stats b{font-size:clamp(40px,5vw,66px);letter-spacing:-.05em;display:block;line-height:1}.stats span{color:var(--mut);font-size:14px}
